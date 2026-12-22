@@ -1,0 +1,6 @@
+/build/
+/AndroidManifest.xml
+*.apk
+*.jks
+*.p12
+*.keystore
