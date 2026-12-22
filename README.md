@@ -14,6 +14,20 @@ An Android LSPosed module that requests a display mode around 120 Hz for Minecra
 
 High refresh rate was reported working on one OPPO ColorOS device with LeviLauncher (module v1.0) and standalone Minecraft (v1.1.0). Other devices and OS builds are untested. A compatible display and working LSPosed are required. **120 Hz is not a guarantee of 120 rendered FPS.**
 
+## 实测对比 / Before and after
+
+**系统设置 / System setting** — ColorOS 已为 Minecraft 选择「120 Hz（默认）」，但未启用模块时，游戏主菜单的刷新率指示仍显示 60。  
+ColorOS was already set to “120 Hz (default)” for Minecraft, but the display refresh-rate indicator still read 60 on the game menu before enabling the module.
+
+<img src="docs/screenshots/coloros-120hz-setting.jpg" alt="ColorOS：Minecraft 的应用刷新率已设为 120 Hz / Minecraft set to 120 Hz in ColorOS" width="260">
+
+| 开启前 / Before enabling | 开启后 / After enabling |
+| --- | --- |
+| ![主菜单刷新率指示为 60 / Menu refresh-rate indicator reads 60](docs/screenshots/minecraft-before-60.jpg) | ![主菜单刷新率指示为 120 / Menu refresh-rate indicator reads 120](docs/screenshots/minecraft-after-120.jpg) |
+
+以上是同一台手机上 Minecraft v26.70 主菜单的刷新率对比，不是进世界后的渲染帧率测试。  
+These screenshots compare display refresh rates on the Minecraft v26.70 main menu on one device, not rendered FPS in a world.
+
 ## 安装 / Installation
 
 1. 从 [Releases](../../releases) 下载并安装 APK / Download and install the APK from Releases.
